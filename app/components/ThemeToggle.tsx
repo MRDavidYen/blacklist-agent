@@ -9,7 +9,7 @@ export function ThemeToggle() {
     <button
       onClick={toggleTheme}
       className="fixed top-6 right-6 p-3 rounded-full bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 shadow-lg hover:shadow-xl transition-all hover:scale-110 z-50"
-      aria-label="Toggle theme"
+      aria-label="切換主題"
     >
       {theme === "light" ? (
         <svg
